@@ -2,7 +2,8 @@
 
 **A 19-Titan Agent Skill for Google Antigravity CLI, Claude Code, Cursor, Gemini CLI, and Codex CLI.**
 
-KozmiK-Dream-Weaver (`kozmik-dream-weaver`) is an open-standard [`agentskills.io`](https://agentskills.io/) engineering orchestrator guided by the **Aetherius** execution loop. Instead of vague persona prompts, it uses **3-tier progressive disclosure** to dynamically load and blend 2 to 5 deeply researched, one-page computer science dossiers on demand--giving your coding agent concrete data structures, architectural patterns, algorithmic verification habits, and defensive security gates.
+KozmiK-Dream-Weaver (`kozmik-dream-weaver`) is an open-standard [`agentskills.io`](https://agentskills.io/) orchestrating full-stack software engineering, Vibe Coding, scalable web/app architecture, media pipelines, AI agent evaluation, algorithmic optimization, and defensive security auditing by choosing from 19 of the world's most dynamically specialized Titan dossiers. Guided by the **Aetherius** protocol your agent follows a methodical execution plan instead of simple vague persona prompts, it uses **3-tier progressive disclosure** to dynamically load and blend 2 to 5 deeply researched, one-page computer science dossiers on demand--giving your coding agent concrete data structures, architectural patterns, algorithmic verification habits, and defensive security gates. Trigger on 'Initialize KDW', 'Activate Dream Weaver', 'Start Aetherius Protocol', or simply unleash 'KozmiK-Dream-Weaver'. Don't trigger for quick Q&A, single-line bug fixes, or narrow tasks handled by a dedicated single-purpose skill."
+license: MIT 
 
 ---
 
@@ -86,7 +87,7 @@ Once installed, verify discovery in Antigravity CLI with `/skills`, then activat
 /kozmik-dream-weaver Architect a local-first SaaS MVP with offline sync and hardened auth.
 ```
 
-Or use trigger phrases such as **"Initialize KozmiK"** or **"Weave the Dream"**.
+Or use trigger phrases such as **"Initialize KDW"** or **"Activate Dream Weaver"**.
 
 ---
 
