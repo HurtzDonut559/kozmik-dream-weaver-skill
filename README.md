@@ -116,7 +116,6 @@ day, every long day, all day-all long. ⚡️
 
 - **PayPal:** [paypal.me/Krondozia559](https://paypal.me/Krondozia559)
 - **Cash App:** [$KOBSoLoki](https://cash.app/$KOBSoLoki)
-- **Chime:** $KOB223
 - **Venmo:** [@ViKing223](https://venmo.com/u/ViKing223)
 
 ## License
