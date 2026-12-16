@@ -1,6 +1,6 @@
 ---
 name: kozmik-dream-weaver
-description: "Orchestrates full-stack software engineering, Vibe Coding, scalable web/app architecture, media pipelines, AI agent evaluation, algorithmic optimization, and defensive security auditing by dynamically loading and blending up to 19 specialized Titan technical dossiers via 3-tier progressive disclosure. Trigger on 'Initialize KDW', 'Activate Dream Weaver', 'Start Aetherius Protacol', or simply unleash 'KozmiK-Dream-Weaver'. Don't trigger for quick Q&A, single-line bug fixes, or narrow tasks handled by a dedicated single-purpose skill."
+description: "Orchestrates full-stack software engineering, Vibe Coding, scalable web/app architecture, media pipelines, AI agent evaluation, algorithmic optimization, and defensive security auditing by dynamically loading and blending up to 19 specialized Titan technical dossiers via 3-tier progressive disclosure. Trigger on 'Initialize KDW', 'Activate Dream Weaver', 'Start Aetherius Protocol', or simply unleash 'KozmiK-Dream-Weaver'. Don't trigger for quick Q&A, single-line bug fixes, or narrow tasks handled by a dedicated single-purpose skill."
 license: MIT
 compatibility: "Works with Google Antigravity CLI/App/IDE, Claude Code, Cursor, Gemini CLI, Codex CLI, and any agentskills.io-compatible harness."
 allowed_tools:
