@@ -108,8 +108,15 @@ changes land by reviewed pull request with the validator passing.
 
 ## Support
 
-If this skill saves you time, you can support its development with a tip.
-<!-- Support link added by maintainer: PayPal / Cash App -->
+If this skill accelerates your coding, helps you weave your dream software,
+or ship your projects faster/better, please feel free to support its
+development and future developments. Thank you so much, very many times
+each day, every long day, all day-all long. ⚡️
+
+- **PayPal:** [paypal.me/Krondozia559](https://paypal.me/Krondozia559)
+- **Cash App:** [$KOBSoLoki](https://cash.app/$KOBSoLoki)
+- **Chime:** $KOB223
+- **Venmo:** [@ViKing223](https://venmo.com/u/ViKing223)
 
 ## License
 
