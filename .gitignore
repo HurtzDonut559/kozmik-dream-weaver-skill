@@ -1,0 +1,27 @@
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary local installer scripts
+install-part*.ps1
+build-kdw-*.mjs
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor & IDE caches
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Local agent / build scratchpads
+node_modules/
+dist/
+coverage/
+*.log
