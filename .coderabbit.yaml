@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# kozmik-dream-weaver-skill (public) — CodeRabbit config (prepared 2026-12-21, not yet committed)
+# Place at repo root as .coderabbit.yaml.
+language: en-US
+tone_instructions: "Direct and specific. Must-fix first, then polish."
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: true
+  changed_files_summary: true
+  path_instructions:
+    - path: "**/*"
+      instructions: |
+        Public 19-Titan KDW agent skill repo. Hard rules:
+        - SECRETS/PII: flag any API key, token, personal email/phone/address, private repo link, or non-public payment handle in any file. This repo is public.
+        - Roster consistency: 19 Titans everywhere; flag stale 15-Titan counts, stale 9-pillar wording, and user-facing Forge3D (display name is FORG3D).
+        - No paying/subscription-per-AI wording in public copy; users pay per mission.
+        - Installers/scripts: flag curl|sh patterns, destructive commands without confirmation, and any instruction that asks users to paste secrets into chat or commit them.
+        - Claims must be provable: flag unproven results, promised deliverables, or open-source/exclusivity commitments not approved by the owner.
+  path_filters:
+    - "!**/*.glb"
+  auto_review:
+    enabled: true
+    drafts: false
+    auto_incremental_review: true
+chat:
+  auto_reply: true
+knowledge_base:
+  opt_out: false
+  learnings:
+    scope: local
